@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap');
+
+/* Variables */
+:root {
+    --bg: #14131a;
+    --surface: #1c1b24;
+    --primary: #e6e4ec;
+    --secondary: #a879f0;
+    --lime: #a8f03c;
+    --text: #b7b5c0;
+    --border: #2a2933;
+}
+
+/* Global styles */
+* {
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    letter-spacing: .02em;
+}
+
+.btn {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    font-size: .95rem;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    text-align: center;
+    padding: .7em 1.8em;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 2rem;
+}
+
+.btn__light {
+    background: transparent;
+    border: 1px solid var(--secondary);
+    color: var(--primary);
+}
+
+.btn__light:hover {
+    background: var(--secondary);
+    color: var(--bg);
+    transition: all .4s;
+}
