@@ -18,6 +18,13 @@ const Projects = () => {
                 <img src={job3} alt="Proyecto 3" />
             </figure>
         </div>
+
+        <div className="footer__icons">
+            <a href="#" className="fab fa-facebook"></a>
+            <a href="#" className="fab fa-x-twitter"></a>
+            <a href="#" className="fab fa-github"></a>
+            <a href="#" className="fab fa-whatsapp"></a>
+        </div>
     </section>
   );
 };

@@ -23,6 +23,10 @@ const Main = () => {
                     <span className="principal__arrow principal__purple">→</span> sobre mí
                 </a>
             </div>
+
+            <a href="./sites/dashboard.html" className="btn btn__light principal__dashboard">
+                Dashboard
+            </a>
         </main>
     );
 };

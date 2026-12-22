@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css');
 
 /* Variables */
 :root {
@@ -60,5 +61,4 @@ h1, h2, h3 {
 .btn__light:hover {
     background: var(--secondary);
     color: var(--bg);
-    transition: all .4s;
 }

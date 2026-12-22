@@ -78,6 +78,10 @@
     margin-right: .3rem;
 }
 
+.principal__dashboard {
+    margin: 2rem 0 0;
+}
+
 @media (width >= 768px) {
     .principal__description {
         font-size: 1.05rem;
