@@ -24,7 +24,7 @@ const Main = () => {
                 </a>
             </div>
 
-            <a href="./sites/dashboard.html" className="btn btn__light principal__dashboard">
+            <a href="#/dashboard" className="btn btn__light principal__dashboard">
                 Dashboard
             </a>
         </main>
