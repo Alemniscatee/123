@@ -16,6 +16,7 @@ const Header = () => {
                 <li><a href="#experience">Experiencia</a></li>
                 <li><a href="#contacto">Contacto</a></li>
                 <li><a href="#/login">Login</a></li>
+                <li><a href="#/register">Register</a></li>
             </ul>
         </nav>
 

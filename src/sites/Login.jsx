@@ -35,6 +35,10 @@ const Login = () => {
                     <button className="btn btn__light" type="submit">Entrar</button>
                 </form>
 
+                <p className="site__text">
+                    ¿No tienes cuenta?
+                    <a className="site__link" href="#/register"> Regístrate</a>
+                </p>
                 <a className="site__back" href="#inicio">← Volver al portafolio</a>
             </main>
 

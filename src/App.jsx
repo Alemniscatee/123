@@ -1,11 +1,7 @@
 import { useEffect, useState } from "react";
-import About from "./components/About/About.jsx";
-import Experience from "./components/Experience/Experience.jsx";
-import Footer from "./components/footer/footer.jsx";
-import Header from "./components/header/Header.jsx";
-import Projects from "./components/Projects/projects.jsx";
 import Dashboard from "./sites/Dashboard.jsx";
 import Login from "./sites/Login.jsx";
+import Register from "./sites/Register.jsx";
 
 const App = () => {
   const [route, setRoute] = useState(window.location.hash);
@@ -17,7 +13,7 @@ const App = () => {
   }, []);
 
   useEffect(() => {
-    if (route === "#/login" || route === "#/dashboard") {
+    if (route === "#/login" || route === "#/register") {
       window.scrollTo(0, 0);
       return;
     }
@@ -29,17 +25,9 @@ const App = () => {
   }, [route]);
 
   if (route === "#/login") return <Login />;
-  if (route === "#/dashboard") return <Dashboard />;
+  if (route === "#/register") return <Register />;
 
-  return (
-    <>
-      <Header />
-      <About />
-      <Experience />
-      <Projects />
-      <Footer />
-    </>
-  );
+  return <Dashboard />;
 }
 
 export default App
