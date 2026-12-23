@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import Main from "../Main/main.jsx";
 import "./Header.css";
 
@@ -15,8 +16,8 @@ const Header = () => {
                 <li><a href="#projects">Proyectos</a></li>
                 <li><a href="#experience">Experiencia</a></li>
                 <li><a href="#contacto">Contacto</a></li>
-                <li><a href="#/login">Login</a></li>
-                <li><a href="#/register">Register</a></li>
+                <li><Link to="/login">Login</Link></li>
+                <li><Link to="/register">Register</Link></li>
             </ul>
         </nav>
 

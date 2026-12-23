@@ -1,33 +1,38 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import Dashboard from "./sites/Dashboard.jsx";
 import Login from "./sites/Login.jsx";
 import Register from "./sites/Register.jsx";
 
+const ScrollToHash = () => {
+  const { pathname, hash } = useLocation();
+
+  useEffect(() => {
+    if (hash) {
+      const section = document.getElementById(hash.replace("#", ""));
+      if (section) {
+        section.scrollIntoView();
+        return;
+      }
+    }
+    window.scrollTo(0, 0);
+  }, [pathname, hash]);
+
+  return null;
+};
+
 const App = () => {
-  const [route, setRoute] = useState(window.location.hash);
+  return (
+    <BrowserRouter>
+      <ScrollToHash />
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+      </Routes>
+    </BrowserRouter>
+  );
+};
 
-  useEffect(() => {
-    const onHashChange = () => setRoute(window.location.hash);
-    window.addEventListener("hashchange", onHashChange);
-    return () => window.removeEventListener("hashchange", onHashChange);
-  }, []);
-
-  useEffect(() => {
-    if (route === "#/login" || route === "#/register") {
-      window.scrollTo(0, 0);
-      return;
-    }
-    const id = route.replace("#", "");
-    if (id) {
-      const section = document.getElementById(id);
-      if (section) section.scrollIntoView();
-    }
-  }, [route]);
-
-  if (route === "#/login") return <Login />;
-  if (route === "#/register") return <Register />;
-
-  return <Dashboard />;
-}
-
-export default App
+export default App;

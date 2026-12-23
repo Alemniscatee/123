@@ -1,21 +1,24 @@
+import { Link, useNavigate } from "react-router-dom";
 import "./sites.css";
 
 const Login = () => {
+    const navigate = useNavigate();
+
     const handleSubmit = (e) => {
         e.preventDefault();
-        window.location.hash = "#/dashboard";
+        navigate("/dashboard");
     };
 
     return (
         <div className="site">
             <nav className="site__nav">
-                <a className="site__logo" href="#inicio">Alejandro Freire</a>
+                <Link className="site__logo" to="/#inicio">Alejandro Freire</Link>
                 <ul className="site__menu">
-                    <li><a href="#inicio">Inicio</a></li>
-                    <li><a href="#about">Sobre Mí</a></li>
-                    <li><a href="#projects">Proyectos</a></li>
-                    <li><a href="#experience">Experiencia</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
+                    <li><Link to="/#inicio">Inicio</Link></li>
+                    <li><Link to="/#about">Sobre Mí</Link></li>
+                    <li><Link to="/#projects">Proyectos</Link></li>
+                    <li><Link to="/#experience">Experiencia</Link></li>
+                    <li><Link to="/#contacto">Contacto</Link></li>
                 </ul>
             </nav>
 
@@ -37,9 +40,9 @@ const Login = () => {
 
                 <p className="site__text">
                     ¿No tienes cuenta?
-                    <a className="site__link" href="#/register"> Regístrate</a>
+                    <Link className="site__link" to="/register"> Regístrate</Link>
                 </p>
-                <a className="site__back" href="#inicio">← Volver al portafolio</a>
+                <Link className="site__back" to="/">← Volver al portafolio</Link>
             </main>
 
             <div className="site__footer">© 2026 Alejandro Freire</div>

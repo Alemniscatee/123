@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./Main.css";
 
 const Main = () => {
@@ -24,9 +25,9 @@ const Main = () => {
                 </a>
             </div>
 
-            <a href="#/dashboard" className="btn btn__light principal__dashboard">
+            <Link to="/dashboard" className="btn btn__light principal__dashboard">
                 Dashboard
-            </a>
+            </Link>
         </main>
     );
 };
